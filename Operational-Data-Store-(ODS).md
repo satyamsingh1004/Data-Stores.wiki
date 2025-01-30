@@ -2,6 +2,7 @@
 * It's designed to provide a near real-time, integrated view of current data.
 * An ODS is used for Operational Reporting and Analysis. ODS enables businesses to track key performance indicators (KPIs) and monitor operational 
   metrics with up-to-the-minute data. an ODS is a valuable tool for organizations that need to access and analyze their operational data in near real- 
-  time. 
+  time. It provides a platform for data integration, cleansing, and transformation, and it supports a variety of use cases, including operational 
+  reporting, business intelligence, and system integration.
 
 
