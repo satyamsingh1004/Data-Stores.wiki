@@ -5,4 +5,9 @@
   time. It provides a platform for data integration, cleansing, and transformation, and it supports a variety of use cases, including operational 
   reporting, business intelligence, and system integration.
 
+### Cloud ODS
+* Microsoft Azure: Azure SQL Database
+* GCP: Cloud SQL, Cloud Spanner
+* Amazon: Amazon RDS (Aurora is often a top choice for performance-sensitive ODS needs) 
+
 
